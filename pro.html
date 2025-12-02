@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Projects Section */
+.projects-section {
+    padding: 70px 0;
+    background: #f7f7f7;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    font-size: 22px;
+    color: #ff6b3d;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #555;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+
+/* ===== HEADER ===== */
+header {
+    width: 100%;
+    height: 80px;
+    background: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.quote-btn {
+    background: #ff7b50;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    </style>
+</head>
+<body>
+     <header>
+        <div class="logo">🏗️ Construction Co.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="srvs.html">Services</a>
+            <a href="pro.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button class="quote-btn">Get a Quote</button>
+    </header>
+
+    <section class="projects-section">
+    <div class="container">
+        <h2 class="section-title">Our Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img src="/luxury villa.jpg" alt="Project 1">
+                <div class="project-info">
+                    <h3>Luxury Villa</h3>
+                    <p>High-end modern villa with premium architecture.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="corporate tower.jpg" alt="Project 2">
+                <div class="project-info">
+                    <h3>Corporate Tower</h3>
+                    <p>Smart workspace tower with cutting-edge design.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="residential building.jpg" alt="Project 3">
+                <div class="project-info">
+                    <h3>Residential Building</h3>
+                    <p>Fully equipped high-rise apartment project.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="farmhouse village.jpeg" alt="Project 4">
+                <div class="project-info">
+                    <h3>Farmhouse Project</h3>
+                    <p>Nature-inspired luxury farmhouse construction.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
